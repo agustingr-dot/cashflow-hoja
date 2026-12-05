@@ -1,6 +1,6 @@
 /* Service worker: guarda la app en el dispositivo para que abra sin conexión.
    Sube CACHE al cambiar de versión para que los clientes se actualicen. */
-const CACHE = "cashflow-v17d";
+const CACHE = "cashflow-v17f";
 const ARCHIVOS = [
   "./",
   "./index.html",
