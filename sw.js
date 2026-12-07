@@ -1,10 +1,11 @@
 /* Service worker: guarda la app en el dispositivo para que abra sin conexión.
    Sube CACHE al cambiar de versión para que los clientes se actualicen. */
-const CACHE = "cashflow-v17f";
+const CACHE = "cashflow-v19";
 const ARCHIVOS = [
   "./",
   "./index.html",
   "./manifest.webmanifest",
+  "./config.js",
   "./apple-touch-icon.png",
   "./icon-192.png",
   "./icon-512.png",
